@@ -1,0 +1,31 @@
+name: pi05_airoa_hsr_lora
+model:
+  type: pi0
+  pi05: true
+  action_dim: 32
+  action_horizon: 16
+  max_token_len: 200
+  dtype: bfloat16
+  paligemma_variant: gemma_2b_lora
+  action_expert_variant: gemma_300m_lora
+data:
+  robot: toyota_hsr
+  asset_id: airoa_hsr
+  use_quantile_norm: true
+  default_prompt: null
+  adapt_to_pi: true
+  convert_gripper: false
+  joint_names:
+    - arm_lift_joint
+    - arm_flex_joint
+    - arm_roll_joint
+    - wrist_flex_joint
+    - wrist_roll_joint
+    - gripper
+    - head_pan_joint
+    - head_tilt_joint
+    - base_x
+    - base_y
+    - base_theta
+inference:
+  num_steps: 10
