@@ -32,7 +32,7 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/Physical-Intelligence/openpi"
+Repository = "https://github.com/Tellterubouzu/ICRA_hsr_eval"
 
 [build-system]
 requires = ["hatchling"]
