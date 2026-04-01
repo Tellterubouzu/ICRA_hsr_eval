@@ -6,8 +6,8 @@ import numpy as np
 import orbax.checkpoint as ocp
 import sentencepiece
 
-import openpi.models.utils.fsq_tokenizer as fsq_tokenizer
-import openpi.shared.download as download
+import icra_hsr_eval.models.utils.fsq_tokenizer as fsq_tokenizer
+import icra_hsr_eval.shared.download as download
 
 
 class PaligemmaTokenizer:

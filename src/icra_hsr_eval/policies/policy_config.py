@@ -7,12 +7,12 @@ from typing import Any
 import jax
 import jax.numpy as jnp
 
-import openpi.transforms as transforms
-from openpi.evaluation import checkpoint_utils
-from openpi.evaluation import specs as eval_specs
-from openpi.models import model as _model
-from openpi.policies import hsr_policy
-from openpi.policies.policy import Policy
+import icra_hsr_eval.transforms as transforms
+from icra_hsr_eval.evaluation import checkpoint_utils
+from icra_hsr_eval.evaluation import specs as eval_specs
+from icra_hsr_eval.models import model as _model
+from icra_hsr_eval.policies import hsr_policy
+from icra_hsr_eval.policies.policy import Policy
 
 
 def build_hsr_transforms(
@@ -43,7 +43,7 @@ def build_hsr_transforms(
 
 
 def _model_tokenizer(max_len: int):
-    from openpi.models import tokenizer as _tokenizer
+    from icra_hsr_eval.models import tokenizer as _tokenizer
 
     return _tokenizer.PaligemmaTokenizer(max_len=max_len)
 

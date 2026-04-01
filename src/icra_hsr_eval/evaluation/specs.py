@@ -6,7 +6,7 @@ from typing import Any
 
 import yaml
 
-from openpi.models import pi0_config
+from icra_hsr_eval.models import pi0_config
 
 
 @dataclasses.dataclass(frozen=True)

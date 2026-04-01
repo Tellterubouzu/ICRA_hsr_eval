@@ -7,11 +7,11 @@ import jax
 import jax.numpy as jnp
 from typing_extensions import override
 
-from openpi.models import model as _model
-from openpi.models import pi0_config
-import openpi.models.gemma as _gemma
-import openpi.models.siglip as _siglip
-from openpi.shared import array_typing as at
+from icra_hsr_eval.models import model as _model
+from icra_hsr_eval.models import pi0_config
+import icra_hsr_eval.models.gemma as _gemma
+import icra_hsr_eval.models.siglip as _siglip
+from icra_hsr_eval.shared import array_typing as at
 
 logger = logging.getLogger("openpi")
 

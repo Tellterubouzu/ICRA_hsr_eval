@@ -20,7 +20,7 @@ import flax.linen as nn
 import jax
 import jax.numpy as jnp
 
-from openpi.models import resnet as models_resnet
+from icra_hsr_eval.models import resnet as models_resnet
 
 Array = Any
 PRNGKey = Any

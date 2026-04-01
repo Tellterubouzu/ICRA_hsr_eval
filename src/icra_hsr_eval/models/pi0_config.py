@@ -6,13 +6,13 @@ import jax
 import jax.numpy as jnp
 from typing_extensions import override
 
-from openpi.models import model as _model
-import openpi.models.gemma as _gemma
-from openpi.shared import array_typing as at
-import openpi.shared.nnx_utils as nnx_utils
+from icra_hsr_eval.models import model as _model
+import icra_hsr_eval.models.gemma as _gemma
+from icra_hsr_eval.shared import array_typing as at
+import icra_hsr_eval.shared.nnx_utils as nnx_utils
 
 if TYPE_CHECKING:
-    from openpi.models.pi0 import Pi0
+    from icra_hsr_eval.models.pi0 import Pi0
 
 
 @dataclasses.dataclass(frozen=True)
@@ -47,7 +47,7 @@ class Pi0Config(_model.BaseModelConfig):
 
     @override
     def create(self, rng: at.KeyArrayLike) -> "Pi0":
-        from openpi.models.pi0 import Pi0
+        from icra_hsr_eval.models.pi0 import Pi0
 
         return Pi0(self, rngs=nnx.Rngs(rng))
 

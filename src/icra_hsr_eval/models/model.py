@@ -15,8 +15,8 @@ import jax.numpy as jnp
 import numpy as np
 import orbax.checkpoint as ocp
 
-from openpi.shared import image_tools
-import openpi.shared.array_typing as at
+from icra_hsr_eval.shared import image_tools
+import icra_hsr_eval.shared.array_typing as at
 
 logger = logging.getLogger("openpi")
 

@@ -6,11 +6,11 @@ from typing import Protocol, TypeAlias, TypeVar, runtime_checkable
 import flax.traverse_util as traverse_util
 import jax
 import numpy as np
-from openpi.shared import image_tools
+from icra_hsr_eval.shared import image_tools
 
-from openpi.models import tokenizer as _tokenizer
-from openpi.shared import array_typing as at
-from openpi.shared import normalize as _normalize
+from icra_hsr_eval.models import tokenizer as _tokenizer
+from icra_hsr_eval.shared import array_typing as at
+from icra_hsr_eval.shared import normalize as _normalize
 
 DataDict: TypeAlias = at.PyTree
 NormStats: TypeAlias = _normalize.NormStats

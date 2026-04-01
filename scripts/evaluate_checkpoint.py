@@ -11,13 +11,13 @@ import numpy as np
 import tyro
 from tqdm.auto import tqdm
 
-from openpi.evaluation.episode_dataset import EpisodeSequence
-from openpi.evaluation.episode_dataset import LocalLeRobotMetadata
-from openpi.evaluation.metrics import aggregate_records, compute_joint_scales, per_joint_metrics
-from openpi.evaluation.plotting import plot_episode_trajectories, sanitize_name
-from openpi.evaluation.reporting import write_csv
-from openpi.evaluation.specs import load_model_spec
-from openpi.policies.policy_config import create_policy_from_checkpoint
+from icra_hsr_eval.evaluation.episode_dataset import EpisodeSequence
+from icra_hsr_eval.evaluation.episode_dataset import LocalLeRobotMetadata
+from icra_hsr_eval.evaluation.metrics import aggregate_records, compute_joint_scales, per_joint_metrics
+from icra_hsr_eval.evaluation.plotting import plot_episode_trajectories, sanitize_name
+from icra_hsr_eval.evaluation.reporting import write_csv
+from icra_hsr_eval.evaluation.specs import load_model_spec
+from icra_hsr_eval.policies.policy_config import create_policy_from_checkpoint
 
 
 @dataclasses.dataclass

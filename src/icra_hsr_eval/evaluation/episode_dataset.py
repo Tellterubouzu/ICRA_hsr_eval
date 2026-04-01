@@ -10,7 +10,7 @@ from typing import Any, Iterator
 import numpy as np
 import pyarrow.parquet as pq
 
-from openpi.evaluation.video_reader import IndexedVideoReader
+from icra_hsr_eval.evaluation.video_reader import IndexedVideoReader
 
 
 @dataclasses.dataclass(frozen=True)

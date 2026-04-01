@@ -3,7 +3,7 @@ from __future__ import annotations
 import logging
 from pathlib import Path
 
-from openpi.shared import normalize as _normalize
+from icra_hsr_eval.shared import normalize as _normalize
 
 
 def resolve_checkpoint_step_dir(checkpoint_path: str | Path) -> Path:

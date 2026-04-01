@@ -9,10 +9,10 @@ import jax
 import jax.numpy as jnp
 import numpy as np
 
-from openpi import transforms as _transforms
-from openpi.models import model as _model
-from openpi.shared import nnx_utils
-import openpi.shared.array_typing as at
+from icra_hsr_eval import transforms as _transforms
+from icra_hsr_eval.models import model as _model
+from icra_hsr_eval.shared import nnx_utils
+import icra_hsr_eval.shared.array_typing as at
 
 
 class Policy:

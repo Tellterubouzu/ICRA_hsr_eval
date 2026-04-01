@@ -6,7 +6,7 @@ import einops
 import numpy as np
 from PIL import Image
 
-from openpi import transforms
+from icra_hsr_eval import transforms
 
 
 @dataclasses.dataclass(frozen=True)
